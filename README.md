@@ -22,7 +22,7 @@ This project demonstrates **game physics, GUI rendering, and event-driven progra
 |----------|-----------|
 | ![Gameplay](./screenshots/gameplay.png) | ![Game Over](./screenshots/gameover.png) |
 
-*(Add your own screenshots here by saving them inside a `screenshots/` folder in your repo)*  
+
 
 ---
 
@@ -40,5 +40,5 @@ This project demonstrates **game physics, GUI rendering, and event-driven progra
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/FlappyBird-Java.git
+   git clone https://github.com/Rajesh23189/FlappyBird-Java.git
    cd FlappyBird-Java
